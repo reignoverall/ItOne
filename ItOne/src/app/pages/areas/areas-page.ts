@@ -34,7 +34,7 @@ const PINS: { town: string; x: number; y: number }[] = [
           </h1>
           <p class="mt-5 max-w-xl text-lg text-slate-200">
             We serve {{ areas.length }} communities across the valley with same-day appointments and
-            24/7 emergency response. Not on the list? Call {{ company.phoneDisplay }} — we often
+            24/7 emergency response. Not on the list? Call {{ company.phoneDisplay }} we often
             travel a little further.
           </p>
         </div>

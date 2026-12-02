@@ -35,7 +35,7 @@ import { findAreaByZip, ZipLookup } from '../../data/areas';
         @switch (result()?.status) {
           @case ('served') {
             <p class="flex flex-wrap items-center gap-x-2 font-medium text-emerald-800">
-              Good news — we serve {{ servedTown() }}!
+              Good news we serve {{ servedTown() }}!
               <a routerLink="/request" class="font-semibold text-navy-800 underline"
                 >Request service</a
               >
@@ -43,7 +43,7 @@ import { findAreaByZip, ZipLookup } from '../../data/areas';
           }
           @case ('not-served') {
             <p class="text-slate-700">
-              We don’t currently serve that ZIP, but call us — we may still be able to help.
+              We don’t currently serve that ZIP, but call us we may still be able to help.
             </p>
           }
           @case ('invalid') {

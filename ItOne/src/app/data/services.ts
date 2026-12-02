@@ -14,7 +14,7 @@ export const SERVICES: HvacService[] = [
     id: 'ac-repair',
     name: 'AC Repair',
     summary:
-      'Warm air, strange noises or a unit that won’t start — we diagnose fast and fix it right.',
+      'Warm air, strange noises or a unit that won’t start we diagnose fast and fix it right.',
     icon: 'M12 2v20M4.9 4.9l14.2 14.2M2 12h20M4.9 19.1L19.1 4.9M12 2l-2 2m2-2l2 2m-2 18l-2-2m2 2l2-2',
   },
   {
@@ -35,7 +35,7 @@ export const SERVICES: HvacService[] = [
     id: 'maintenance',
     name: 'Maintenance Plans',
     summary:
-      'Twice-yearly tune-ups, priority scheduling and 15% off repairs — fewer surprises, lower bills.',
+      'Twice-yearly tune-ups, priority scheduling and 15% off repairs fewer surprises, lower bills.',
     icon: 'M14.7 6.3a4 4 0 0 0-5.4 5.4L3 18l3 3 6.3-6.3a4 4 0 0 0 5.4-5.4l-2.5 2.5-2.5-.5-.5-2.5z',
   },
   {

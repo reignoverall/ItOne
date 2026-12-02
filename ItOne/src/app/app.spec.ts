@@ -23,7 +23,7 @@ describe('App', () => {
     expect(el.querySelector('main#main')).toBeTruthy();
     expect(el.querySelector('app-site-header')).toBeTruthy();
     expect(el.querySelector('footer')?.textContent).toContain(
-      'Demo site — company, reviews and details are sample content.',
+      'Demo site company, reviews and details are sample content.',
     );
   });
 

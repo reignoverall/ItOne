@@ -50,7 +50,7 @@ import { NAV_LINKS } from './site-header';
           class="container-page flex flex-col gap-2 py-6 text-xs text-slate-400 sm:flex-row sm:justify-between"
         >
           <p>© {{ year }} {{ company.name }}. Licensed &amp; insured.</p>
-          <p>Demo site — company, reviews and details are sample content.</p>
+          <p>Demo site company, reviews and details are sample content.</p>
         </div>
       </div>
     </footer>

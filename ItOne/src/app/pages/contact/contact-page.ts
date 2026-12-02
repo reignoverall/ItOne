@@ -80,7 +80,7 @@ const emptyMessage = (): ContactMessage => ({ name: '', email: '', message: '' }
             Message sent
           </h2>
           <p class="mt-2 text-slate-600">
-            Thanks, {{ done.name }} — we’ll get back to you within one business day.
+            Thanks, {{ done.name }} we’ll get back to you within one business day.
           </p>
           <button type="button" class="btn-primary mt-6" (click)="reset()">
             Send another message
