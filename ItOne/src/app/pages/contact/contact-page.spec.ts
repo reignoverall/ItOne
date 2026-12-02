@@ -49,7 +49,7 @@ describe('ContactPage', () => {
     await type('contact-message', 'Do you service heat pumps?');
     await submit();
     expect(el.textContent).toContain(
-      'Thanks, Sam — we’ll get back to you within one business day.',
+      'Thanks, Sam we’ll get back to you within one business day.',
     );
     expect(el.querySelector('form')).toBeNull();
 

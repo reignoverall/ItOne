@@ -21,13 +21,13 @@ describe('ZipChecker', () => {
 
   it('confirms a served ZIP by town name', async () => {
     const result = await check('80512');
-    expect(result.textContent).toContain('Good news — we serve Ridgeline!');
+    expect(result.textContent).toContain('Good news we serve Ridgeline!');
     expect(result.querySelector('a[href="/request"]')).toBeTruthy();
   });
 
   it('explains when a ZIP is outside the area', async () => {
     expect((await check('99999')).textContent).toContain(
-      'We don’t currently serve that ZIP, but call us — we may still be able to help.',
+      'We don’t currently serve that ZIP, but call us we may still be able to help.',
     );
   });
 

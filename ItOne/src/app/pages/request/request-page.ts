@@ -40,7 +40,7 @@ const WINDOW_LABELS = {
           <a [href]="company.phoneHref" class="font-semibold text-white underline">{{
             company.phoneDisplay
           }}</a>
-          — we answer 24/7.
+          we answer 24/7.
         </p>
       </div>
     </section>
@@ -220,7 +220,7 @@ const WINDOW_LABELS = {
                 <a [href]="company.phoneHref" class="font-semibold underline">{{
                   company.phoneDisplay
                 }}</a>
-                for the fastest response — a technician is on call right now.
+                for the fastest response a technician is on call right now.
               </p>
             }
 

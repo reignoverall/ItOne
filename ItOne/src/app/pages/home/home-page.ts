@@ -18,7 +18,7 @@ const WHY_US = [
   },
   {
     title: 'Same-day service',
-    text: 'Call before noon and we’ll be there today — evenings and weekends included.',
+    text: 'Call before noon and we’ll be there today evenings and weekends included.',
   },
   {
     title: 'Certified technicians',
@@ -26,7 +26,7 @@ const WHY_US = [
   },
   {
     title: '100% satisfaction guarantee',
-    text: 'If you’re not happy, we’ll make it right — or your service call is free.',
+    text: 'If you’re not happy, we’ll make it right or your service call is free.',
   },
 ];
 
